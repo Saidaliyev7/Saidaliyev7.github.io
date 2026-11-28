@@ -1,0 +1,16 @@
+var e={slug:`link`,name:`Link`,add:`qatjs add link`,keys:[[`Enter`,`follow`]],components:[{name:`Link`,tag:`ui-link`,description:``,props:[{name:`href`,type:`QatHref`,attribute:!0},{name:`external`,type:`boolean`,attribute:!0}],events:[]}],source:`<div class="code"><div class="code-bar"><span class="code-file"><span class="code-dot code-qx" aria-hidden="true"></span>Example.qx</span><span class="code-status" data-status="14 lines">14 lines</span><a class="try" href="/play#src=aW1wb3J0IExpbmsgZnJvbSAnLi91aS9saW5rL2xpbmsucXgnCgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBFeGFtcGxlKCkgewogIHJldHVybiAoCiAgICA8cCBjbGFzcz0iZXhhbXBsZS1yb3ciPgogICAgICA8TGluayBocmVmPSIvZG9jcyI-CiAgICAgICAgUmVhZCB0aGUgZG9jcwogICAgICA8L0xpbms-CiAgICAgIDxMaW5rIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9TYWlkYWxpeWV2Ny9xYXQiIGV4dGVybmFsPgogICAgICAgIEdpdEh1YgogICAgICA8L0xpbms-CiAgICA8L3A-CiAgKQp9Cg">Open in the playground</a><button type="button" class="code-copy">Copy</button></div><pre tabindex="0"><code class="hljs language-jsx"><span class="l"><span class="hljs-keyword">import</span> <span class="hljs-title class_">Link</span> <span class="hljs-keyword">from</span> <span class="hljs-string">'./ui/link/link.qx'</span></span>
+<span class="l"></span>
+<span class="l"><span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">Example</span>(<span class="hljs-params"></span>) {</span>
+<span class="l">  <span class="hljs-keyword">return</span> (</span>
+<span class="l">    <span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">p</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"example-row"</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;<span class="hljs-name">Link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"/docs"</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">        Read the docs</span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;/<span class="hljs-name">Link</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;<span class="hljs-name">Link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://github.com/Saidaliyev7/qat"</span> <span class="hljs-attr">external</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">        GitHub</span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;/<span class="hljs-name">Link</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">    <span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></span></span>
+<span class="l">  )</span>
+<span class="l">}</span></code></pre></div>
+`,addCode:`<div class="code"><div class="code-bar"><span class="code-file"><span class="code-dot code-other" aria-hidden="true"></span>shell</span><span class="code-status" data-status="1 line">1 line</span><button type="button" class="code-copy">Copy</button></div><pre tabindex="0"><code class="hljs language-sh"><span class="l">npx qatjs add <span class="hljs-built_in">link</span></span></code></pre></div>
+`};export{e as default};

@@ -1,0 +1,413 @@
+{
+  "$schema": "https://qat.dev/schema/core/v1.json",
+  "version": 1,
+  "units": [
+    "core",
+    "deep",
+    "context",
+    "svg",
+    "prop",
+    "portal",
+    "schedule",
+    "attr",
+    "events.delegated",
+    "events.direct",
+    "branch",
+    "list",
+    "class",
+    "watch",
+    "dynamic",
+    "selector",
+    "list.key",
+    "list.index",
+    "props",
+    "style"
+  ],
+  "removed": [
+    "transition",
+    "boundary",
+    "deep.collections",
+    "element",
+    "spread",
+    "css",
+    "keep"
+  ],
+  "events": null,
+  "uses": [
+    "attr",
+    "branch",
+    "class",
+    "context",
+    "deep",
+    "dynamic",
+    "events.delegated:*",
+    "events.direct",
+    "list",
+    "list.index",
+    "list.key",
+    "portal",
+    "prop",
+    "props",
+    "schedule",
+    "selector",
+    "style",
+    "svg",
+    "watch"
+  ],
+  "gzip": 4479,
+  "full": 4581,
+  "note": null,
+  "why": {
+    "core": [],
+    "deep": [
+      {
+        "file": "@qatjs/form/dist/chunk-KEL6Y5PG.js",
+        "line": 11,
+        "col": 18,
+        "syntax": "deep `state({…})` / `state([…])`"
+      },
+      {
+        "file": "@qatjs/form/dist/chunk-KEL6Y5PG.js",
+        "line": 12,
+        "col": 20,
+        "syntax": "deep `state({…})` / `state([…])`"
+      },
+      {
+        "file": "@qatjs/form/dist/chunk-KEL6Y5PG.js",
+        "line": 13,
+        "col": 18,
+        "syntax": "deep `state({…})` / `state([…])`"
+      }
+    ],
+    "context": [
+      {
+        "file": "@qatjs/load/dist/index.js",
+        "line": 40,
+        "col": 17,
+        "syntax": "`provide()` / `inject()`"
+      },
+      {
+        "file": "@qatjs/load/dist/index.js",
+        "line": 103,
+        "col": 3,
+        "syntax": "`provide()` / `inject()`"
+      },
+      {
+        "file": "@qatjs/load/dist/index.js",
+        "line": 132,
+        "col": 3,
+        "syntax": "`provide()` / `inject()`"
+      }
+    ],
+    "svg": [
+      {
+        "file": "@qatjs/resume/dist/chunk-ILOEGU7C.js",
+        "line": 133,
+        "col": 19,
+        "syntax": "`dom.template()`"
+      },
+      {
+        "file": "src/ui/banner/banner.qx",
+        "line": 1,
+        "col": 1,
+        "syntax": "<svg> template"
+      },
+      {
+        "file": "src/ui/banner/banner.qx",
+        "line": 1,
+        "col": 1,
+        "syntax": "<svg> template"
+      }
+    ],
+    "prop": [
+      {
+        "file": "@qatjs/resume/dist/chunk-ILOEGU7C.js",
+        "line": 189,
+        "col": 19,
+        "syntax": "`dom.setProperty()`"
+      },
+      {
+        "file": "src/components/editor.qx",
+        "line": 36,
+        "col": 9,
+        "syntax": "the value property"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 206,
+        "col": 21,
+        "syntax": "the value property"
+      }
+    ],
+    "portal": [
+      {
+        "file": "@qatjs/resume/dist/chunk-ILOEGU7C.js",
+        "line": 289,
+        "col": 12,
+        "syntax": "`<Portal>`"
+      }
+    ],
+    "schedule": [
+      {
+        "file": "@qatjs/router/dist/index.js",
+        "line": 133,
+        "col": 25,
+        "syntax": "`defer()` / `transition()` / `chunked()` / `watch(…, { debounce })`"
+      }
+    ],
+    "attr": [
+      {
+        "file": "src/components/editor.qx",
+        "line": 29,
+        "col": 9,
+        "syntax": "id={…}"
+      },
+      {
+        "file": "src/components/editor.qx",
+        "line": 30,
+        "col": 9,
+        "syntax": "aria-label={…}"
+      },
+      {
+        "file": "src/components/editor.qx",
+        "line": 31,
+        "col": 9,
+        "syntax": "rows={…}"
+      }
+    ],
+    "events.delegated": [
+      {
+        "file": "src/components/editor.qx",
+        "line": 37,
+        "col": 9,
+        "syntax": "on:input"
+      },
+      {
+        "file": "src/home/Bill.qx",
+        "line": 12,
+        "col": 56,
+        "syntax": "on:click"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 168,
+        "col": 11,
+        "syntax": "on:click"
+      }
+    ],
+    "events.direct": [
+      {
+        "file": "src/components/editor.qx",
+        "line": 38,
+        "col": 9,
+        "syntax": "on:focus"
+      },
+      {
+        "file": "src/components/editor.qx",
+        "line": 39,
+        "col": 9,
+        "syntax": "on:scroll"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 204,
+        "col": 30,
+        "syntax": "on:change"
+      }
+    ],
+    "branch": [
+      {
+        "file": "src/layouts/doc.qx",
+        "line": 22,
+        "col": 9,
+        "syntax": "`{if}` / `{switch}`"
+      },
+      {
+        "file": "src/layouts/doc.qx",
+        "line": 31,
+        "col": 11,
+        "syntax": "`{if}` / `{switch}`"
+      },
+      {
+        "file": "src/layouts/doc.qx",
+        "line": 37,
+        "col": 11,
+        "syntax": "`{if}` / `{switch}`"
+      }
+    ],
+    "list": [
+      {
+        "file": "src/layouts/doc.qx",
+        "line": 49,
+        "col": 13,
+        "syntax": "{for}"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 205,
+        "col": 11,
+        "syntax": "{for}"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 259,
+        "col": 11,
+        "syntax": "{for}"
+      }
+    ],
+    "class": [
+      {
+        "file": "src/layouts/doc.qx",
+        "line": 50,
+        "col": 19,
+        "syntax": "class:sub"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 239,
+        "col": 24,
+        "syntax": "class:home"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 248,
+        "col": 11,
+        "syntax": "class:open"
+      }
+    ],
+    "watch": [
+      {
+        "file": "src/layouts/site.qx",
+        "line": 52,
+        "col": 3,
+        "syntax": "`watch()`"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 53,
+        "col": 3,
+        "syntax": "`watch()`"
+      },
+      {
+        "file": "src/layouts/site.qx",
+        "line": 55,
+        "col": 3,
+        "syntax": "`watch()`"
+      }
+    ],
+    "dynamic": [
+      {
+        "file": "src/layouts/site.qx",
+        "line": 229,
+        "col": 8,
+        "syntax": "`<Dynamic>`"
+      },
+      {
+        "file": "src/pages/migrate.qx",
+        "line": 105,
+        "col": 34,
+        "syntax": "`<Dynamic>`"
+      },
+      {
+        "file": "src/pages/migrate.qx",
+        "line": 105,
+        "col": 37,
+        "syntax": "`<Dynamic>`"
+      }
+    ],
+    "selector": [
+      {
+        "file": "src/pages/home.qx",
+        "line": 157,
+        "col": 13,
+        "syntax": "`selector()`"
+      },
+      {
+        "file": "src/ui/checkbox/checkbox.qx",
+        "line": 97,
+        "col": 7,
+        "syntax": "`selector()`"
+      }
+    ],
+    "list.key": [
+      {
+        "file": "src/pages/migrate.qx",
+        "line": 148,
+        "col": 15,
+        "syntax": "{for} with key={…}"
+      },
+      {
+        "file": "src/ui/checkbox/checkbox.qx",
+        "line": 97,
+        "col": 7,
+        "syntax": "{for} with key={…}"
+      },
+      {
+        "file": "src/ui/chips/chips.qx",
+        "line": 73,
+        "col": 9,
+        "syntax": "{for} with key={…}"
+      }
+    ],
+    "list.index": [
+      {
+        "file": "src/ui/breadcrumb/breadcrumb.qx",
+        "line": 38,
+        "col": 9,
+        "syntax": "{for} with an index"
+      },
+      {
+        "file": "src/ui/date/date.qx",
+        "line": 413,
+        "col": 13,
+        "syntax": "{for} with an index"
+      },
+      {
+        "file": "src/ui/grid/grid.qx",
+        "line": 211,
+        "col": 15,
+        "syntax": "{for} with an index"
+      }
+    ],
+    "props": [
+      {
+        "file": "src/ui/calendar/calendar.qx",
+        "line": 135,
+        "col": 11,
+        "syntax": "`{...spread}` / `...rest` props"
+      },
+      {
+        "file": "src/ui/calendar/calendar.qx",
+        "line": 142,
+        "col": 11,
+        "syntax": "`{...spread}` / `...rest` props"
+      },
+      {
+        "file": "src/ui/combobox/combobox.qx",
+        "line": 115,
+        "col": 5,
+        "syntax": "`{...spread}` / `...rest` props"
+      }
+    ],
+    "style": [
+      {
+        "file": "src/ui/color/color.qx",
+        "line": 57,
+        "col": 40,
+        "syntax": "style:background"
+      },
+      {
+        "file": "src/ui/color/color.qx",
+        "line": 85,
+        "col": 15,
+        "syntax": "style:background"
+      },
+      {
+        "file": "src/ui/disclosure/disclosure.qx",
+        "line": 162,
+        "col": 11,
+        "syntax": "style:padding-left"
+      }
+    ]
+  }
+}

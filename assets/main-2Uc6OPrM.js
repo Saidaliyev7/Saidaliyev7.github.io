@@ -1,0 +1,1 @@
+import{P as e,h as t,k as n}from"./qat.js";import{t as r}from"./routes.js";import{i}from"./components.js";e(()=>{let e=i.theme();e===`light`||e===`dark`?document.documentElement.dataset.theme=e:delete document.documentElement.dataset.theme}),await t;const a=document.getElementById(`app`);n(r,a);

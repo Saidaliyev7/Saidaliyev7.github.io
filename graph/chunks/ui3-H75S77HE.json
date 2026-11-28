@@ -1,0 +1,1 @@
+{"$schema":"https://qat.dev/schema/graph/v2.json","version":2,"slice":"chunk:ui3","nodes":[{"id":"chunk:ui3","kind":"chunk"},{"id":"src/pages/ui.qx","kind":"module"},{"id":"src/pages/ui.qx#UIIndex","kind":"component"},{"id":"src/pages/ui.qx#UIIndex.{for}","kind":"block"}],"edges":[["src/pages/ui.qx","imports","src/data/components.js"]],"modules":["src/pages/ui.qx"]}

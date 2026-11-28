@@ -1,0 +1,590 @@
+{
+  "$schema": "https://qat.dev/schema/static/v1.json",
+  "version": 1,
+  "adapter": "static",
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "status": 200
+    },
+    {
+      "path": "/play",
+      "file": "play/index.html",
+      "status": 200
+    },
+    {
+      "path": "/play/migrate",
+      "file": "play/migrate/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui",
+      "file": "ui/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/button",
+      "file": "ui/button/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/link",
+      "file": "ui/link/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/segmented",
+      "file": "ui/segmented/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/toggle",
+      "file": "ui/toggle/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/input",
+      "file": "ui/input/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/checkbox",
+      "file": "ui/checkbox/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/form",
+      "file": "ui/form/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/select",
+      "file": "ui/select/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/combobox",
+      "file": "ui/combobox/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/listbox",
+      "file": "ui/listbox/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/menu",
+      "file": "ui/menu/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/dialog",
+      "file": "ui/dialog/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/popover",
+      "file": "ui/popover/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/tooltip",
+      "file": "ui/tooltip/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/toast",
+      "file": "ui/toast/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/command",
+      "file": "ui/command/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/tabs",
+      "file": "ui/tabs/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/breadcrumb",
+      "file": "ui/breadcrumb/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/pagination",
+      "file": "ui/pagination/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/shell",
+      "file": "ui/shell/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/stepper",
+      "file": "ui/stepper/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/table",
+      "file": "ui/table/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/grid",
+      "file": "ui/grid/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/list",
+      "file": "ui/list/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/disclosure",
+      "file": "ui/disclosure/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/calendar",
+      "file": "ui/calendar/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/date",
+      "file": "ui/date/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/week",
+      "file": "ui/week/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/vault",
+      "file": "ui/vault/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/otp",
+      "file": "ui/otp/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/chips",
+      "file": "ui/chips/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/color",
+      "file": "ui/color/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/slider",
+      "file": "ui/slider/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/upload",
+      "file": "ui/upload/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/badge",
+      "file": "ui/badge/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/avatar",
+      "file": "ui/avatar/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/progress",
+      "file": "ui/progress/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/skeleton",
+      "file": "ui/skeleton/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/card",
+      "file": "ui/card/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/kpi",
+      "file": "ui/kpi/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/timeline",
+      "file": "ui/timeline/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/empty",
+      "file": "ui/empty/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/banner",
+      "file": "ui/banner/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/kbd",
+      "file": "ui/kbd/index.html",
+      "status": 200
+    },
+    {
+      "path": "/ui/framework",
+      "file": "ui/framework/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/README",
+      "file": "v/0.9/README/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/reactivity",
+      "file": "v/0.9/reactivity/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/components",
+      "file": "v/0.9/components/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/events",
+      "file": "v/0.9/events/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/styling",
+      "file": "v/0.9/styling/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/tsx",
+      "file": "v/0.9/tsx/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/state",
+      "file": "v/0.9/state/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/load",
+      "file": "v/0.9/load/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/form",
+      "file": "v/0.9/form/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/router",
+      "file": "v/0.9/router/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/head",
+      "file": "v/0.9/head/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/collaboration",
+      "file": "v/0.9/collaboration/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/secrets",
+      "file": "v/0.9/secrets/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/vault",
+      "file": "v/0.9/vault/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/threat-model",
+      "file": "v/0.9/threat-model/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/backend",
+      "file": "v/0.9/backend/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/dev",
+      "file": "v/0.9/dev/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/debug",
+      "file": "v/0.9/debug/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/testing",
+      "file": "v/0.9/testing/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/compress",
+      "file": "v/0.9/compress/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/optimization",
+      "file": "v/0.9/optimization/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/server",
+      "file": "v/0.9/server/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/migrate",
+      "file": "v/0.9/migrate/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/federation",
+      "file": "v/0.9/federation/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/runtime",
+      "file": "v/0.9/runtime/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/virtual",
+      "file": "v/0.9/virtual/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/datagrid",
+      "file": "v/0.9/datagrid/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/security",
+      "file": "v/0.9/security/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/browsers",
+      "file": "v/0.9/browsers/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/scale",
+      "file": "v/0.9/scale/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/graph",
+      "file": "v/0.9/graph/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/vitals",
+      "file": "v/0.9/vitals/index.html",
+      "status": 200
+    },
+    {
+      "path": "/v/0.9/why",
+      "file": "v/0.9/why/index.html",
+      "status": 200
+    },
+    {
+      "path": "/docs",
+      "file": "docs/index.html",
+      "status": 200
+    },
+    {
+      "path": "/reactivity",
+      "file": "reactivity/index.html",
+      "status": 200
+    },
+    {
+      "path": "/components",
+      "file": "components/index.html",
+      "status": 200
+    },
+    {
+      "path": "/events",
+      "file": "events/index.html",
+      "status": 200
+    },
+    {
+      "path": "/styling",
+      "file": "styling/index.html",
+      "status": 200
+    },
+    {
+      "path": "/tsx",
+      "file": "tsx/index.html",
+      "status": 200
+    },
+    {
+      "path": "/state",
+      "file": "state/index.html",
+      "status": 200
+    },
+    {
+      "path": "/load",
+      "file": "load/index.html",
+      "status": 200
+    },
+    {
+      "path": "/form",
+      "file": "form/index.html",
+      "status": 200
+    },
+    {
+      "path": "/router",
+      "file": "router/index.html",
+      "status": 200
+    },
+    {
+      "path": "/head",
+      "file": "head/index.html",
+      "status": 200
+    },
+    {
+      "path": "/collaboration",
+      "file": "collaboration/index.html",
+      "status": 200
+    },
+    {
+      "path": "/secrets",
+      "file": "secrets/index.html",
+      "status": 200
+    },
+    {
+      "path": "/vault",
+      "file": "vault/index.html",
+      "status": 200
+    },
+    {
+      "path": "/threat-model",
+      "file": "threat-model/index.html",
+      "status": 200
+    },
+    {
+      "path": "/backend",
+      "file": "backend/index.html",
+      "status": 200
+    },
+    {
+      "path": "/dev",
+      "file": "dev/index.html",
+      "status": 200
+    },
+    {
+      "path": "/debug",
+      "file": "debug/index.html",
+      "status": 200
+    },
+    {
+      "path": "/testing",
+      "file": "testing/index.html",
+      "status": 200
+    },
+    {
+      "path": "/compress",
+      "file": "compress/index.html",
+      "status": 200
+    },
+    {
+      "path": "/optimization",
+      "file": "optimization/index.html",
+      "status": 200
+    },
+    {
+      "path": "/server",
+      "file": "server/index.html",
+      "status": 200
+    },
+    {
+      "path": "/migrate",
+      "file": "migrate/index.html",
+      "status": 200
+    },
+    {
+      "path": "/federation",
+      "file": "federation/index.html",
+      "status": 200
+    },
+    {
+      "path": "/runtime",
+      "file": "runtime/index.html",
+      "status": 200
+    },
+    {
+      "path": "/virtual",
+      "file": "virtual/index.html",
+      "status": 200
+    },
+    {
+      "path": "/datagrid",
+      "file": "datagrid/index.html",
+      "status": 200
+    },
+    {
+      "path": "/security",
+      "file": "security/index.html",
+      "status": 200
+    },
+    {
+      "path": "/browsers",
+      "file": "browsers/index.html",
+      "status": 200
+    },
+    {
+      "path": "/scale",
+      "file": "scale/index.html",
+      "status": 200
+    },
+    {
+      "path": "/graph",
+      "file": "graph/index.html",
+      "status": 200
+    },
+    {
+      "path": "/vitals",
+      "file": "vitals/index.html",
+      "status": 200
+    },
+    {
+      "path": "/why",
+      "file": "why/index.html",
+      "status": 200
+    },
+    {
+      "path": "*",
+      "file": "404.html",
+      "status": 404
+    }
+  ],
+  "skipped": [],
+  "shell": null,
+  "sitemap": "sitemap.xml"
+}

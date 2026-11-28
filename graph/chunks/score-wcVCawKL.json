@@ -1,0 +1,1 @@
+{"$schema":"https://qat.dev/schema/graph/v2.json","version":2,"slice":"chunk:score","nodes":[{"id":"chunk:score","kind":"chunk"},{"id":"src/search/score.js","kind":"module"}],"edges":[],"modules":["src/search/score.js"]}

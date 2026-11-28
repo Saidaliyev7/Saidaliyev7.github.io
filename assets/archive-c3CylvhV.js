@@ -1,0 +1,1 @@
+import{r as e,t}from"./_~docs.js";const n=[...e.map(e=>({minor:`0.9`,slug:e.slug}))],r={},i=async(e,n)=>{let i=e==`0.9`?await t(n):Object.hasOwn(r,e+`/`+n)?(await r[e+`/`+n]()).default:null;return i&&{...i,minor:e,current:e==`0.9`}};export{n,i as t};

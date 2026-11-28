@@ -1,0 +1,26 @@
+var e={slug:`badge`,name:`Badge`,add:`qatjs add badge`,keys:[],components:[{name:`Badge`,tag:`ui-badge`,description:``,props:[{name:`tone`,type:`'success' | 'warning' | 'danger' | 'info' | 'neutral'`,attribute:!0},{name:`dot`,type:`boolean`,attribute:!0}],events:[]}],source:`<div class="code"><div class="code-bar"><span class="code-file"><span class="code-dot code-qx" aria-hidden="true"></span>Example.qx</span><span class="code-status" data-status="24 lines">24 lines</span><a class="try" href="/play#src=aW1wb3J0IEJhZGdlIGZyb20gJy4vdWkvYmFkZ2UvYmFkZ2UucXgnCgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBFeGFtcGxlKCkgewogIHJldHVybiAoCiAgICA8cCBjbGFzcz0iZXhhbXBsZS1yb3ciPgogICAgICA8QmFkZ2UgdG9uZT0ic3VjY2VzcyI-CiAgICAgICAgRGVsaXZlcmVkCiAgICAgIDwvQmFkZ2U-CiAgICAgIDxCYWRnZSB0b25lPSJ3YXJuaW5nIj4KICAgICAgICBPbiB0aGUgd2F5CiAgICAgIDwvQmFkZ2U-CiAgICAgIDxCYWRnZSB0b25lPSJkYW5nZXIiPgogICAgICAgIEZhaWxlZAogICAgICA8L0JhZGdlPgogICAgICA8QmFkZ2UgdG9uZT0iaW5mbyI-CiAgICAgICAgTmV3CiAgICAgIDwvQmFkZ2U-CiAgICAgIDxCYWRnZT5EcmFmdDwvQmFkZ2U-CiAgICAgIDxCYWRnZSB0b25lPSJzdWNjZXNzIiBkb3Q-CiAgICAgICAgT25saW5lCiAgICAgIDwvQmFkZ2U-CiAgICA8L3A-CiAgKQp9Cg">Open in the playground</a><button type="button" class="code-copy">Copy</button></div><pre tabindex="0"><code class="hljs language-jsx"><span class="l"><span class="hljs-keyword">import</span> <span class="hljs-title class_">Badge</span> <span class="hljs-keyword">from</span> <span class="hljs-string">'./ui/badge/badge.qx'</span></span>
+<span class="l"></span>
+<span class="l"><span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">Example</span>(<span class="hljs-params"></span>) {</span>
+<span class="l">  <span class="hljs-keyword">return</span> (</span>
+<span class="l">    <span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">p</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"example-row"</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;<span class="hljs-name">Badge</span> <span class="hljs-attr">tone</span>=<span class="hljs-string">"success"</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">        Delivered</span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;/<span class="hljs-name">Badge</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;<span class="hljs-name">Badge</span> <span class="hljs-attr">tone</span>=<span class="hljs-string">"warning"</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">        On the way</span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;/<span class="hljs-name">Badge</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;<span class="hljs-name">Badge</span> <span class="hljs-attr">tone</span>=<span class="hljs-string">"danger"</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">        Failed</span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;/<span class="hljs-name">Badge</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;<span class="hljs-name">Badge</span> <span class="hljs-attr">tone</span>=<span class="hljs-string">"info"</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">        New</span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;/<span class="hljs-name">Badge</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;<span class="hljs-name">Badge</span>&gt;</span>Draft<span class="hljs-tag">&lt;/<span class="hljs-name">Badge</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;<span class="hljs-name">Badge</span> <span class="hljs-attr">tone</span>=<span class="hljs-string">"success"</span> <span class="hljs-attr">dot</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">        Online</span></span>
+<span class="l"><span class="language-xml">      <span class="hljs-tag">&lt;/<span class="hljs-name">Badge</span>&gt;</span></span></span>
+<span class="l"><span class="language-xml">    <span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></span></span>
+<span class="l">  )</span>
+<span class="l">}</span></code></pre></div>
+`,addCode:`<div class="code"><div class="code-bar"><span class="code-file"><span class="code-dot code-other" aria-hidden="true"></span>shell</span><span class="code-status" data-status="1 line">1 line</span><button type="button" class="code-copy">Copy</button></div><pre tabindex="0"><code class="hljs language-sh"><span class="l">npx qatjs add badge</span></code></pre></div>
+`};export{e as default};

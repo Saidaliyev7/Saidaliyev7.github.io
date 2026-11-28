@@ -1,0 +1,1 @@
+{"$schema":"https://qat.dev/schema/graph/v2.json","version":2,"slice":"chunk:code","nodes":[{"id":"chunk:code","kind":"chunk"},{"id":"src/code.js","kind":"module"}],"edges":[],"modules":["src/code.js"]}

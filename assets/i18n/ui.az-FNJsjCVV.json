@@ -1,0 +1,1 @@
+{"$schema":"https://qat.dev/schema/messages/v1.json","version":1,"locale":"az","messages":{"ui.indexLead":["Sizə məxsus komponentlər: ",["command"]," birini tətbiqinizin ",["dir"]," qovluğuna .qx və .tsx olaraq, dizayn token-ləri üzərində stili ilə köçürür. Hər səhifədə komponent canlı işləyir, onun prop-ları, hadisələri və düymələri var."]}}

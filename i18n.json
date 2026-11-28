@@ -1,0 +1,718 @@
+{
+  "$schema": "https://qat.dev/schema/i18n/v1.json",
+  "version": 1,
+  "locales": [
+    "az",
+    "en"
+  ],
+  "chunks": {
+    "assets/404-ryp62HMI.js": {
+      "keys": 3,
+      "files": {
+        "az": "assets/i18n/404.az-cfBDQiXk.json",
+        "en": "assets/i18n/404.en-n7dp8cDC.json"
+      }
+    },
+    "assets/components-mtp3x_oX.js": {
+      "keys": 25,
+      "files": {
+        "az": "assets/i18n/components.az-4mXdKTRE.json",
+        "en": "assets/i18n/components.en-_8qsBsbW.json"
+      }
+    },
+    "assets/doc-DCDk6yyM.js": {
+      "keys": 14,
+      "files": {
+        "az": "assets/i18n/doc.az-ybMW9q7J.json",
+        "en": "assets/i18n/doc.en-WOm3LziA.json"
+      }
+    },
+    "assets/doc2-VdUS-wm0.js": {
+      "keys": 2,
+      "files": {
+        "az": "assets/i18n/doc.az-HMOGlYvT.json",
+        "en": "assets/i18n/doc.en-qFlYMBAU.json"
+      }
+    },
+    "assets/error-BQ-1vbVU.js": {
+      "keys": 2,
+      "files": {
+        "az": "assets/i18n/error.az-OKe6-nla.json",
+        "en": "assets/i18n/error.en-aDiWkTKf.json"
+      }
+    },
+    "assets/home2-RpVuSZfv.js": {
+      "keys": 55,
+      "files": {
+        "az": "assets/i18n/home.az-7f_NNxD_.json",
+        "en": "assets/i18n/home.en-kAttBgZA.json"
+      }
+    },
+    "assets/migrate2-ATPiWy1G.js": {
+      "keys": 18,
+      "files": {
+        "az": "assets/i18n/migrate.az-VaD2pibB.json",
+        "en": "assets/i18n/migrate.en-xox4H7Hu.json"
+      }
+    },
+    "assets/play2-USZIqz_w.js": {
+      "keys": 13,
+      "files": {
+        "az": "assets/i18n/play.az--DJ9tfOb.json",
+        "en": "assets/i18n/play.en-KRo455B9.json"
+      }
+    },
+    "assets/site-_d0jDK3z.js": {
+      "keys": 54,
+      "files": {
+        "az": "assets/i18n/site.az-xIWCRKCw.json",
+        "en": "assets/i18n/site.en-tYa4lki6.json"
+      }
+    },
+    "assets/ui2-vQ9gtCAv.js": {
+      "keys": 17,
+      "files": {
+        "az": "assets/i18n/ui.az-fjmSa3L9.json",
+        "en": "assets/i18n/ui.en-UIsIUHLX.json"
+      }
+    },
+    "assets/ui3-M2_Dj4Ug.js": {
+      "keys": 1,
+      "files": {
+        "az": "assets/i18n/ui.az-FNJsjCVV.json",
+        "en": "assets/i18n/ui.en-BKMVh2KC.json"
+      }
+    }
+  },
+  "routes": {
+    "/": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/home.az-7f_NNxD_.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/home.en-kAttBgZA.json"
+      ]
+    },
+    "/play": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/play.az--DJ9tfOb.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/play.en-KRo455B9.json"
+      ]
+    },
+    "/play/migrate": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/migrate.az-VaD2pibB.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/migrate.en-xox4H7Hu.json"
+      ]
+    },
+    "/ui": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-FNJsjCVV.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-BKMVh2KC.json"
+      ]
+    },
+    "/ui/button": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/link": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/segmented": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/toggle": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/input": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/checkbox": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/form": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/select": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/combobox": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/listbox": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/menu": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/dialog": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/popover": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/tooltip": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/toast": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/command": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/tabs": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/breadcrumb": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/pagination": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/shell": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/stepper": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/table": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/grid": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/list": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/disclosure": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/calendar": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/date": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/week": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/vault": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/otp": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/chips": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/color": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/slider": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/upload": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/badge": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/avatar": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/progress": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/skeleton": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/card": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/kpi": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/timeline": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/empty": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/banner": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/kbd": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/ui/framework": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/ui.az-fjmSa3L9.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/ui.en-UIsIUHLX.json"
+      ]
+    },
+    "/v/:minor/:slug": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/doc.az-HMOGlYvT.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/doc.en-qFlYMBAU.json"
+      ]
+    },
+    "/docs": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/doc.az-ybMW9q7J.json",
+        "assets/i18n/doc.az-HMOGlYvT.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/doc.en-WOm3LziA.json",
+        "assets/i18n/doc.en-qFlYMBAU.json"
+      ]
+    },
+    "/:slug": {
+      "az": [
+        "assets/i18n/components.az-4mXdKTRE.json",
+        "assets/i18n/site.az-xIWCRKCw.json",
+        "assets/i18n/doc.az-ybMW9q7J.json",
+        "assets/i18n/doc.az-HMOGlYvT.json"
+      ],
+      "en": [
+        "assets/i18n/components.en-_8qsBsbW.json",
+        "assets/i18n/site.en-tYa4lki6.json",
+        "assets/i18n/doc.en-WOm3LziA.json",
+        "assets/i18n/doc.en-qFlYMBAU.json"
+      ]
+    }
+  },
+  "missing": {}
+}
