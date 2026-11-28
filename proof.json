@@ -1,7 +1,7 @@
 {
   "$schema": "https://qat.dev/schema/proof/v1.json",
   "version": 1,
-  "commit": "b1e8fb3fb44ff628d7cce2df59a4bf5f9a3f42e9",
+  "commit": "befcd4cbf3c96eb8dcfb5a6420da265a16343a52",
   "toolchain": {
     "name": "@qatjs/toolchain",
     "version": "0.9.0-rc.2",
@@ -297,7 +297,7 @@
     "docs/index.html": "sha256-ge66F486zJzuXmd3D28JZRKiHwLoHjKBfZF7Mgg37aI=",
     "env.json": "sha256-kN6fZVos/Z7g8pWVjTOKXU78x5dDAhWmGl1oWuoM5Zg=",
     "events/index.html": "sha256-FvEw+wqVcNGZzeTbooZpOfEs3ohpf5XIgkuSzEwktr4=",
-    "favicon.svg": "sha256-ZOdHtQ0viHLpMcuCO3d1rEDat/IbB0vw5BvkjCK+PWY=",
+    "favicon.svg": "sha256-QDV4Kq7Fe6vgSw2lAMlcd7xamZe/4U0j/odqLPOSQ8E=",
     "federation/index.html": "sha256-vi2urY0hIf9DVPa2LGswHF3nfOFVcRdYV1Xy/qX/zAM=",
     "form/index.html": "sha256-bBg68taAJLHL6+j2kOfo2ELevSg5V2UikaxL3q7Pwj4=",
     "graph.json": "sha256-f0B7u89JMnV9JGJ6U7oW0kfycu3aDHYcsl2oNcgzYWY=",
