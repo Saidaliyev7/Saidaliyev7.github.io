@@ -20,7 +20,7 @@ of the language and packages of the framework, typed together.</p>
 <div class="code"><div class="code-bar"><span class="code-file"><span class="code-dot code-other" aria-hidden="true"></span>shell</span><span class="code-status" data-status="3 lines">3 lines</span><button type="button" class="code-copy">Copy</button></div><pre tabindex="0"><code class="hljs language-sh"><span class="l">npm create qatjs my-app     <span class="hljs-comment"># a new app: package.json, index.html, routes, two pages</span></span>
 <span class="l"><span class="hljs-built_in">cd</span> my-app &amp;&amp; npm install</span>
 <span class="l">npx qatjs dev               <span class="hljs-comment"># the dev server; qatjs compress builds, qatjs check checks</span></span></code></pre></div>
-<p>Nothing is on npm yet (0.9.0-rc.2 is in this repository only). Inside it,
+<p>The packages are on npm as <code>@qatjs/*</code>, a release candidate of 0.9. Inside this repository,
 <code>node packages/toolchain/bin/qatjs.js init examples/my-app</code> does the same, and <code>examples/</code> resolves
 the workspace's packages without an install. The rest is in <a href="/dev">dev.md</a>.</p>
 <h2 id="the-words">The words</h2>
@@ -129,8 +129,7 @@ Details: <a href="/reactivity">reactivity.md</a>.</p>
 </tr>
 </tbody>
 </table></div>
-<p>Version <code>0.9.0-rc.2</code> is in this repository; nothing is published. <span class="repo" title="in the repository: CHANGELOG.md">CHANGELOG.md</span>
-has each release.</p>
+<p><span class="repo" title="in the repository: CHANGELOG.md">CHANGELOG.md</span> has each release.</p>
 <p>The language: <span class="repo" title="in the repository: packages/compiler/SPEC.md"><code>packages/compiler/SPEC.md</code></span>. The runtime is also
 usable directly from JavaScript: <a href="/runtime">runtime.md</a>.</p>
 <h2 id="stability">Stability</h2>

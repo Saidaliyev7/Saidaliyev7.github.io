@@ -1,16 +1,16 @@
 {
   "$schema": "https://qat.dev/schema/csp/v1.json",
   "version": 1,
-  "policy": "default-src 'self'; script-src 'self' 'sha256-bCL2x53FpJ1Q4zfeMSEKeBUFFOdTTmD5+Zu6DKo5prE=' 'sha256-2KYGkkvihiXInHbN3t2gHMQSLaMSU+RmOvBlE0kOHO8=' 'sha256-bEoAb3yMQ9f3uVFrlicZNjV9psdjiTfJQRBk0yvaP0Y=' 'sha256-TiJGVPnlqLi1V5EyPRpRpfUIXNWjkiBXmBFyfeECjHw='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+  "policy": "default-src 'self'; script-src 'self' 'sha256-KSkkup7qeWZmSbQNYpRvzqBv1z64RTkkE7g7zJt7q5k=' 'sha256-2KYGkkvihiXInHbN3t2gHMQSLaMSU+RmOvBlE0kOHO8=' 'sha256-LskDq7Azwzl8d1JZdaorqXNYMwmjf+EcYC8W09jg8L0=' 'sha256-TiJGVPnlqLi1V5EyPRpRpfUIXNWjkiBXmBFyfeECjHw='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
   "directives": {
     "default-src": [
       "'self'"
     ],
     "script-src": [
       "'self'",
-      "'sha256-bCL2x53FpJ1Q4zfeMSEKeBUFFOdTTmD5+Zu6DKo5prE='",
+      "'sha256-KSkkup7qeWZmSbQNYpRvzqBv1z64RTkkE7g7zJt7q5k='",
       "'sha256-2KYGkkvihiXInHbN3t2gHMQSLaMSU+RmOvBlE0kOHO8='",
-      "'sha256-bEoAb3yMQ9f3uVFrlicZNjV9psdjiTfJQRBk0yvaP0Y='",
+      "'sha256-LskDq7Azwzl8d1JZdaorqXNYMwmjf+EcYC8W09jg8L0='",
       "'sha256-TiJGVPnlqLi1V5EyPRpRpfUIXNWjkiBXmBFyfeECjHw='"
     ],
     "style-src": [
@@ -42,7 +42,7 @@
   "inline": [
     {
       "type": "import map",
-      "sha256": "sha256-bCL2x53FpJ1Q4zfeMSEKeBUFFOdTTmD5+Zu6DKo5prE="
+      "sha256": "sha256-KSkkup7qeWZmSbQNYpRvzqBv1z64RTkkE7g7zJt7q5k="
     },
     {
       "type": "script",
@@ -50,7 +50,7 @@
     },
     {
       "type": "script",
-      "sha256": "sha256-bEoAb3yMQ9f3uVFrlicZNjV9psdjiTfJQRBk0yvaP0Y="
+      "sha256": "sha256-LskDq7Azwzl8d1JZdaorqXNYMwmjf+EcYC8W09jg8L0="
     },
     {
       "type": "script",

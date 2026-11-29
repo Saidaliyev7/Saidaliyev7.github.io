@@ -19,7 +19,7 @@
     "dynamicImports": []
   },
   "\u0000~docs/page/README": {
-    "file": "assets/README-9rKVpYSD.js",
+    "file": "assets/README-Is_XCS7E.js",
     "imports": [],
     "dynamicImports": []
   },
@@ -27,7 +27,7 @@
     "file": "assets/_~docs-svrgjCt_.js",
     "imports": [],
     "dynamicImports": [
-      "assets/README-9rKVpYSD.js",
+      "assets/README-Is_XCS7E.js",
       "assets/reactivity-UtwFj0CV.js",
       "assets/components2-HH4DVHc7.js",
       "assets/events-032WBbMH.js",
@@ -893,7 +893,7 @@
       "assets/archive-c3CylvhV.js"
     ],
     "dynamicImports": [
-      "assets/site-_d0jDK3z.js",
+      "assets/site-v1kfulcS.js",
       "assets/doc-DCDk6yyM.js",
       "assets/doc2-VdUS-wm0.js",
       "assets/ui-7dE_cRqG.js",
@@ -1054,7 +1054,7 @@
     "dynamicImports": []
   },
   "src/layouts/site.qx": {
-    "file": "assets/site-_d0jDK3z.js",
+    "file": "assets/site-v1kfulcS.js",
     "imports": [
       "assets/qat-BbIRWYgV.js",
       "assets/_~docs-svrgjCt_.js",
